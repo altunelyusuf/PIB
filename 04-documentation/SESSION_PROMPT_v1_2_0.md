@@ -1,6 +1,6 @@
-# PIB/HUB session prompt v1.1.0
+# PIB/HUB session prompt v1.2.0
 
-Written 2026-10-22 at PIB v3.3.0, state section refreshed 2026-10-23 at PIB v3.4.0, to start a fresh session on this package. **Paste the block below.**
+Written 2026-10-22 at PIB v3.3.0, state section refreshed 2026-12-08 at PIB v3.8.1 (the discipline locations and the waiting list are corrected; the urgent publication request of that day is recorded), to start a fresh session on this package. **Paste the block below.**
 
 Everything after it is context for whoever maintains this prompt. Nothing in this file is evidence:
 every figure it mentions is re-derivable from the repository, and the prompt's own first instruction is
@@ -18,12 +18,14 @@ to trust the files over any summary — including this one.
 >
 > Revive the OE discipline from the GitHub page first of all and never trust your memory or summaries.
 > Proceed under the strict OE discipline file latest version on
-> https://github.com/altunelyusuf/Ontologies/tree/main/oe-method/04-documentation/ and lineage
-> discipline file on
-> https://github.com/altunelyusuf/Ontologies/blob/main/backlog-roadmap-framework/04-documentation/ if
-> accessible, otherwise use your local disk, never trust your memory or summaries and execute the
-> ceremony first.
->
+> https://github.com/altunelyusuf/Ontologies/tree/main/oe-method/04-documentation/ and the lineage
+> discipline (with its practice guide) on
+> https://github.com/altunelyusuf/backlog-roadmap-framework/tree/main/04-documentation if accessible,
+> otherwise use your local disk. Never trust your memory or summaries, and execute the ceremony first.
+> Open each folder listing fresh, take the highest version number (compare numbers, not text), read the
+> file in full and state its name and version. Rule texts are read from the governance store and the
+> framework's register by query, never from the discipline files, which only order the work.
+
 > **Start by reading these, in this order. They hold the state; this prompt does not.**
 >
 > 1. `README.md` and `GOVERNANCE.md` — what PIB is, what HUB means, who may change what.
@@ -57,17 +59,29 @@ to trust the files over any summary — including this one.
 
 ---
 
-## What is waiting, and on whom (2026-10-23)
+## What is waiting, and on whom (2026-12-08)
 
-Nothing is in flight. Everything open is waiting on another session or on the owner.
+**Urgent, and first: the academic publication set for the ICONSAD'26 congress.** The owner submits one
+full-text paper by **13 December 2026** (no change allowed afterwards except a reviewer's). The handover
+is in `09-handover-inbox/accepted/` (file `HANDOVER_publication-session_to_PIB_academic-publication-set-for-ICONSAD-2026_v1_0_0.md`),
+accepted on 2026-12-08 with the work open; read it in full, it holds the congress's rules, the owner's
+decisions and the eight tasks. Route: the work is documents, not ontology, shape or tool files, and PIB runs no
+lineage, so it takes PIB's own light path for records and documents (manifest, gate, hygiene; no whole
+measurement unless code, data or pages change). A defect found in the package itself is repaired
+through a normal PIB release. Delivery order: abstract, full text, deck, claim-by-evidence note; the
+owner sends the final Word files himself. A matching request is with the variant-algebra session
+(a citable statement of its current operator set and laws); check its answer, and make the paper true
+without it if it has not come.
 
 | Item | Where it sits | Waiting on |
 |---|---|---|
-| Recall proposal addressed to PAMG | PIB's `09-handover-inbox/outgoing/` since 2026-09-27 | that package having a reachable inbox or repository; searched again on 2026-10-22 in the monorepo and the account's repository list, and there is still none |
-| PIB's reference kit (ontology-native enumeration) | the algebra's inbox, `pending/` | that session's disposition |
-| PIB's reply on the application class | the algebra's inbox, `pending/` | nothing; delivered, no answer needed |
-| The algebra's consumers' note on the rules file | released in its 2.252.0 | nothing; **done in PIB v3.4.0** — dispositioned, measured, re-vendored to its 2.258.0 |
-| **Two untagged versions: v2.18.0 and v3.1.0** | — | **the owner**: one manual "OE tags" run each from the repository's Actions tab, with the version number. v3.1.0 is untagged because its push carried two versions and the workflow tags only the later one |
+| Recall proposal addressed to PAMG | PIB's `09-handover-inbox/outgoing/` since 2026-09-27 | the owner: the course-ontology consolidation is deferred until his urgent work is complete |
+| PIB's reference kit (ontology-native enumeration) | the algebra's inbox | that session's disposition |
+| Two token-gated gates (consumer registration check, profile approval) | skipped by the release gate | a token in the session |
+| Vendored governance tools pinned in October | `14-vendored-oe-tooling/` | nothing urgent; the governance method has moved on since (the ceremony reports its current version); re-vendor after the congress |
+
+Everything else is done: the algebra's consumers' note (v3.4.0), the round-three registration contract (v3.8.0),
+and the two earlier untagged versions (tags v2.18.0 and v3.1.0 now exist).
 
 ## The next pieces of work, in no particular order
 

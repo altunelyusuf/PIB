@@ -1,4 +1,5 @@
-# PIB v3.8.0 — SHA-256 Manifest
+# PIB v3.8.1 — SHA-256 Manifest
+# PATCH from v3.8.0 (2026-12-08): records only. The owner's urgent request for the ICONSAD'26 academic publication set is received, read, routed (PIB's light path for documents) and logged; the session prompt is refreshed (v1.2.0: discipline locations corrected, waiting list current). No code, data or page changed.
 # MINOR from v3.7.1 (2026-10-24): OE's round-three contract is dispositioned (ratified at Profile_High; registry baselines PIB at 3.7.0). Its four findings are answered: the bundle is
 #   re-emitted (builder v3_1_0) stating the release in which each file last changed (3.5.0), bare file names and the dependency list (requirements.txt); validated against the method
 #   shapes, 0 violations on PIB's nodes. The vendored governance tools are re-vendored to the versions now current (structure check v1_9_0, kind coverage v1_2_0, A-Box v1_38_0), and the
@@ -62,7 +63,7 @@ d3e93de82a3b826cc56075a8fc41441cce93584eedb55a116c9fc2091233478f  04-documentati
 10b39ee97f897b5f46116bbc86e3fdd743429409069189ff493476d6741d4614  04-documentation/PROPOSAL_DISPOSITION_v1_0_0.md  (1814b)
 0263039a61e691a6b48adae1482d5b61d31e76a7a5259c720c1e18914f443bbb  04-documentation/PUBLISHED_VOCABULARY_v1_0_0.md  (7744b)
 ec91ed94cfa51d63599650a0868064fde647013c09fc727378b0b2fe85cd0d7c  04-documentation/README.md  (4428b)
-02a23a4323013c134c9a15a498a023c197c2e7fe4dbfbae9b0a6ae6e6e4e5aca  04-documentation/SESSION_PROMPT_v1_1_0.md  (8058b)
+4d678bac7f9f06da2ffc7cdfe5d70b35d90884e6bf12ca6b73f46dc4267d18a3  04-documentation/SESSION_PROMPT_v1_2_0.md  (9393b)
 067223f2008b3bdfbcb998bfb111a3e1c36171ef33af15c038d042c5d205c943  04-documentation/STRUCTURE_PLAN_v1_0_0.md  (11635b)
 d84722040e1b3483a9e5cda60b144f8395aff641ca2578a83c771e756596c546  04-documentation/structure-debt/KIND_COVERAGE_BASELINE_v1_1_0.tsv  (43b)
 5861f1baf88517964008d3a902e9fad024e049e7f982fea9f64cd9ca4303700b  04-documentation/structure-debt/KIND_COVERAGE_DECISIONS_v1_0_0.tsv  (406b)
@@ -92,7 +93,7 @@ bd0cef4a146c3b3daa2d3b87731199036f18f7420ce19e331dca465a93d80740  08-registratio
 429cb8533e02c7e7a65f27f3e9bf35c98cc924b83f177330ee8f0c421317e9ca  09-academic-paper/PROPOSAL_pib-vaf-paper_to_VAF_taxonomy-based-configuration.md  (5375b)
 0c78895d129c0b27fc9af0e67d8c02c5e7abf74b55108c567d777b2e602c1a27  09-academic-paper/README.md  (3363b)
 2daed89db27fb8b0b1a6eb17434d8f87f93d6bcded98800765b35d93c58c5d60  09-academic-paper/pib_vaf_document_v21_0_0.docx  (470379b)
-39c594eae9b482fb4039e5307e8159662bf11addc1eaad59ba0924cd53d0a91d  09-handover-inbox/HANDOVER_LOG.md  (37968b)
+6468ed301ebdf76f7ee5521c75bc394910c30692ee11c0743c890c7cb252ae35  09-handover-inbox/HANDOVER_LOG.md  (38935b)
 17904dad10dc2f7d840e88a9034043e62a57144f21327b8accd0ebe44a01db98  09-handover-inbox/README.md  (2804b)
 bbe249b026283115105b919bf7c4ca4a85e95b6609f678129b985156c7bfd839  09-handover-inbox/accepted/CORRECTION_PIB_to_backlog-roadmap-framework_scope-follows-home-not-annotation_v1_0_0.md  (3531b)
 a2925c44a8e430bc754e88e387aeac45eecc53206526fb956e9d2015b8f20978  09-handover-inbox/accepted/HANDOVER_OE_to_PIB_dependency-shape-changed-since-registration_v1_0_0.md  (2934b)
@@ -105,6 +106,7 @@ c9902757ce7193ae57126e73b1b2a6cec4d4430c3205f7719ac46bd890ef900f  09-handover-in
 1fb27773cff170bc4fefeb88bcba5b391d67b28279fc5eab213f29115a246686  09-handover-inbox/accepted/HANDOVER_PIB_to_VAF_how-to-use-the-ontologies-discovery-processing-synthesis_v1_0_0.md  (6020b)
 345da793219b6574a6b3453e6b177522c5a80849cc9f5c1439360b70d4c16678  09-handover-inbox/accepted/HANDOVER_VAF_to_PIB_discovery-processing-synthesis-answers_v1_0_0.md  (6727b)
 38fa53cc135085e002f4bd54d229b807d7117341f9ca1bd582dd9347ec9f56b0  09-handover-inbox/accepted/HANDOVER_backlog-roadmap-framework_to_PIB_general-vs-profile-specific-rules_v1_0_0.md  (6517b)
+decd920a21716663cf1b9a7e12195872239bbe1eee154fa9d99badf1151fa3e5  09-handover-inbox/accepted/HANDOVER_publication-session_to_PIB_academic-publication-set-for-ICONSAD-2026_v1_0_0.md  (6895b)
 f66699dadaea716f95dc8344cdabcd61f1ee01f1e956e8f10cac498df1f54619  09-handover-inbox/accepted/NOTE_VAF_to_PIB_consumers-note-released-with-a-measured-correction_v1_0_0.md  (1265b)
 728410c23aea97429fa7075b17fcf4b0c95769d4ca93663ec21da2697f437138  09-handover-inbox/accepted/NOTE_VAF_to_PIB_operator-rules-2-supersede-1_v1_0_89.md  (9890b)
 bc92c551f4a04e56e8b7da7b48ed8680716c1cb5b430096e45f93228e961f203  09-handover-inbox/accepted/OEE_to_PIB_round2_contract_v1_0_0.md  (3905b)
@@ -170,5 +172,5 @@ ab91c660f8a18a347cee0477d665abc8092d91e4bf6c24240b0fbc5da3341953  14-vendored-oe
 9c76c1e83e0cd1c1f2ab93892926e12f623aed174d23da8eafd0c134f3afaa24  PROVENANCE.md  (4059b)
 cbb973494b8d87c77f293cea182222f955fedefd88752c22a14388671fa148e3  PUBLISH_RECORD.ttl  (1464b)
 8406e63f155f539913b7dba8c3f99156eb3dc39d1a5ff9b0c50f0863895d8802  README.md  (9657b)
-88206afd2d9b56ca71466c85d1ed1421b1db0e78fa00072697918fb8a9ac54ef  VERSION.txt  (6b)
+8366b0a6a2bd18fbaf821765e4908b8408fbafe3ba962e7d6b32b8b9e0486254  VERSION.txt  (6b)
 c62831dde84bde58bfd32887e0847804c11026fc41f6a19336d49567c18acafa  requirements.txt  (214b)
